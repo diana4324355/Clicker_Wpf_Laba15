@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clicker_Wpf_Laba15", "Clicker_Wpf_Laba15.csproj", "{0AE1CF65-AC80-4A3D-89AC-C063DDB4C8D5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game_WPF_Lab15", "..\GameWPF_Lab15\Game_WPF_Lab15\Game_WPF_Lab15.csproj", "{A288B114-0568-4BAC-9436-EB781A66AECF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FocusTimer_Lab15", "..\FocusTimer_Lab15\FocusTimer_Lab15.csproj", "{A3923172-1EA5-4207-97CE-E7AD1017F674}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0AE1CF65-AC80-4A3D-89AC-C063DDB4C8D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0AE1CF65-AC80-4A3D-89AC-C063DDB4C8D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0AE1CF65-AC80-4A3D-89AC-C063DDB4C8D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0AE1CF65-AC80-4A3D-89AC-C063DDB4C8D5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A288B114-0568-4BAC-9436-EB781A66AECF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A288B114-0568-4BAC-9436-EB781A66AECF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A288B114-0568-4BAC-9436-EB781A66AECF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A288B114-0568-4BAC-9436-EB781A66AECF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3923172-1EA5-4207-97CE-E7AD1017F674}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3923172-1EA5-4207-97CE-E7AD1017F674}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3923172-1EA5-4207-97CE-E7AD1017F674}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3923172-1EA5-4207-97CE-E7AD1017F674}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9782A978-D354-4820-9B04-AB2F0422EC24}
+	EndGlobalSection
+EndGlobal
